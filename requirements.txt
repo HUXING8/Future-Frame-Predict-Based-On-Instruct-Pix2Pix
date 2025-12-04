@@ -1,0 +1,33 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.23.0
+
+# Diffusion Models
+diffusers>=0.24.0
+transformers>=4.35.0
+accelerate>=0.25.0
+
+# Video Processing
+decord>=0.6.0
+opencv-python>=4.8.0
+av>=10.0.0
+
+# Image Processing
+Pillow>=10.0.0
+scikit-image>=0.21.0
+
+# Training & Optimization
+tqdm>=4.65.0
+tensorboard>=2.14.0
+
+# Utilities
+matplotlib>=3.7.0
+scipy>=1.11.0
+
+# Optional: Memory Efficiency
+xformers>=0.0.20  # For memory efficient attention (optional)
+
+# Development
+jupyter>=1.0.0
+ipython>=8.12.0
